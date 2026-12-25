@@ -10,9 +10,7 @@ hl.window_rule({ name = "no-focus-empty", match = { class = "^$", title = "^$", 
 -- Layer Rules
 hl.layer_rule({ match = { namespace = "logout_dialog" }, blur = true })
 hl.layer_rule({ match = { namespace = "rofi" }, blur = true, ignore_alpha = 0.1, animation = "popin 80%" })
-hl.layer_rule({ match = { namespace = "swaync-notification-window" }, blur = true, ignore_alpha = 0.1 })
-hl.layer_rule({ match = { namespace = "swaync-control-center" }, blur = true, ignore_alpha = 0.1 })
-hl.layer_rule({ match = { namespace = "waybar" }, blur = true, ignore_alpha = 0.1 })
+hl.layer_rule({ name = "swaync-notif-blur", match = { namespace = "swaync-notification-window" }, blur = true, ignore_alpha = 0.2 })
+hl.layer_rule({ match = { namespace = "swaync-control-center" }, blur = true, ignore_alpha = 0.2})
 hl.layer_rule({ match = { namespace = "swayosd" }, blur = true, ignore_alpha = 0.1 })
-hl.layer_rule({ match = { namespace = "swaync.*" }, blur = true, ignore_alpha = 0.1 })
-hl.layer_rule({ match = { namespace = ".*swayosd.*" }, blur = true, ignore_alpha = 0.1 })
+hl.layer_rule({ match = { namespace = "waybar" }, blur = true, ignore_alpha = 0.1 })
